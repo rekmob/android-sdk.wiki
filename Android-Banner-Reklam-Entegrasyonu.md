@@ -1,0 +1,77 @@
+###1) Rekmob reklam kütüphanesini (rekmob-sdk-vx.jar) “/libs” klasörü altına atınız.
+
+> <i class="icon-bullseye"></i> Ayrıca android support kütüphanesini de eklemelisiniz:  Eclipse: projede sağ tıklayın > **Android Tools** > **Add Support Library**
+
+### 2) Google play service projesini bağlayınız ve ayarlarını yapınız. 
+
+> https://developers.google.com/mobile-ads-sdk/docs/?hl=TR
+
+### 3) AndroidManifest.xml dosyasında aşağıdaki izinler olmalı:
+```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+```
+### 4) AndroidManifest.xml dosyasına aşağıdaki activity’ler eklenmeli:
+
+```
+<activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.ads.RekmobMraidActivity" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.ads.RekmobBrowser" android:configChanges="keyboardHidden|orientation" />
+
+<!-- Google Play Service --> 
+<meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
+<activity android:name="com.google.android.gms.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
+```
+
+> <i class="icon-bullseye"></i> Manifest dosyanıza eklediğiniz activity class’larını lütfen kontrol ediniz.
+
+### 5) Layout/main.xml dosyanıza aşağıdaki View kodunu koyunuz.
+
+```
+<com.rekmob.ads.RekmobView 
+  android:id="@+id/rekmobAdView"
+  android:layout_width="wrap_content"
+  android:layout_height="wrap_content"
+  android:layout_gravity="center" 
+/>
+
+```
+
+### 6)	Activity içerisinde:
+	
+
+> Genel konfigurasyon aşağıdaki gibidir. onDestroy methodunda reklamı destroy etmeyi unutmayınız!
+
+```
+    public class MainActivity extends Activity{
+    
+    // rekmob.com’dan alacağınız reklam birimi anahtarı
+    static final String REKMOB_AD_UNIT_ID = "reklam birimi anahtarı";
+    
+    RekmobView rekmobView;
+    
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    	setContentView(R.layout.main);
+    
+    	**** Your codes*****
+    	// Rekmob entegrasyonu
+    rekmobView = (RekmobView) findViewById(R.id.rekmobAdView);
+    	rekmobView.setAdUnitId(REKMOB_AD_UNIT_ID);
+    	rekmobView.loadAd();
+    
+    	**** Your code ******
+    }
+    
+    /* Don’t forget to override destroy method */
+    @Override
+    protected void onDestroy() {
+    	if (rekmobView!=null) {
+    	    rekmobView.destroy();
+    	}
+          super.onDestroy();
+        	}
+    }
+  
+```
