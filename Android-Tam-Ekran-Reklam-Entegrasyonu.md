@@ -24,6 +24,7 @@
 ```
 
 > <i class="icon-bullseye"></i> Manifest dosyanıza eklediğiniz activity class’larını lütfen kontrol ediniz.
+
 ### 5) Rekmob Interstistial reklam oluşturulmalı ve gösterilmeli
 
 ```
