@@ -1,0 +1,73 @@
+###1) Put the rekmob sdk library (rekmob-sdk-vx.jar) under “/libs” folder on your project.
+
+> <i class="icon-bullseye"></i> Also rekmob sdk needs Android Support Library. To add on Eclipse: right click on your project > **Android Tools** > **Add Support Library**
+
+### 2) Please integrate Google Play Services to your project. 
+
+> http://developer.android.com/google/play-services/setup.html
+
+### 3) Check your AndroidManifest.xml file.
+```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+```
+### 4) Also check AndroidManifest.xml file again, below activities should be added.
+
+```
+<activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.ads.RekmobMraidActivity" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.ads.RekmobBrowser" android:configChanges="keyboardHidden|orientation" />
+
+<!-- Google Play Service --> 
+<meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
+<activity android:name="com.google.android.gms.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
+```
+
+### 5) Create and display an interstitial ad
+
+```
+
+public class ExampleActivity extends Activity implements RekmobInterstitialAdListener {
+    RekmobInterstitial rekmobInterstitial;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.main);
+        rekmobInterstitial = new RekmobInterstitial(this, REKMOB_AD_UNIT_ID_HERE); 
+       rekmobInterstitial.setInterstitialAdListener(this);
+       rekmobInterstitial.load();
+    }
+
+    @Override
+    protected void onDestroy() {
+        if(rekmobInterstitial!=null){
+        	rekmobInterstitial.destroy();
+        }
+        super.onDestroy();
+    }
+
+    // InterstitialAdListener methods
+    @Override
+    public void onInterstitialLoaded(RekmobInterstitial interstitial) {
+        if (rekmobInterstitial.isReady()) {
+            rekmobInterstitial.show();
+        } else {
+            // Other code
+        }
+    }
+
+    @Override
+    public void onInterstitialFailed(RekmobInterstitial interstitial, String error){}
+
+    @Override
+    public void onInterstitialShown(RekmobInterstitial interstitial) {}
+
+    @Override
+    public void onInterstitialClicked(RekmobInterstitial interstitial) {}
+
+    @Override
+    public void onInterstitialDismissed(RekmobInterstitial interstitial) {}
+}
+
+```
