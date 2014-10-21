@@ -1,11 +1,11 @@
 [Home](https://github.com/rekmob/android-sdk/wiki)
 
-**Integrating the Rekmob SDK** (English)
+ **Integrating the Rekmob SDK** (English)
 
 - [Android Banner Integration](https://github.com/rekmob/android-sdk/wiki/Android-Banner-Integration)
 - [Android Interstitial Integration](https://github.com/rekmob/android-sdk/wiki/Android-Interstitial-Integration)
 
-**Entegrasyon Dökümanları** (Türkçe)
+ ** Entegrasyon Dökümanları** (Türkçe)
 
 - [Android Banner Entegrasyonu](https://github.com/rekmob/android-sdk/wiki/Android-Banner-Reklam-Entegrasyonu)
 - [Android Tam Ekran Entegrasyonu](https://github.com/rekmob/android-sdk/wiki/Android-Tam-Ekran-Reklam-Entegrasyonu)
