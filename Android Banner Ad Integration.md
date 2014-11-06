@@ -16,7 +16,7 @@
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
-3) Right click project folder and click _properties_
+3) Right click project folder and click ***properties***
 ![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
 
 4) Select _Android_ and click _add_ button
