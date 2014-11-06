@@ -4,15 +4,15 @@
 
 ![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/libs_sdk.png)
 
-### 2) Google play service projesini bağlayınız ve ayarlarını yapınız. 
+### 2) Google play services projesini bağlayınız ve ayarlarını yapınız. 
 
 > http://developer.android.com/google/play-services/setup.html
 
-1) Google play service projesini kurunuz.
+1) Google play services projesini kurunuz.
 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
-2) Play service projesini çalışma alanınıza ekleyiniz.
+2) Google Play services projesini çalışma alanınıza ekleyiniz.
 
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
@@ -26,7 +26,7 @@
 
 ![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
 
-5) Listeden **Google Play Service** projesini seçiniz.
+5) Listeden **Google Play Services** projesini seçiniz.
 
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
@@ -37,7 +37,7 @@
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
-### 4) AndroidManifest.xml dosyasına aşağıdaki activity’ler eklenmeli:
+### 4) **AndroidManifest.xml** dosyasına aşağıdaki activity’ler eklenmeli:
 
 ```
 <activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
