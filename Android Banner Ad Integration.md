@@ -8,11 +8,11 @@
 
 > http://developer.android.com/google/play-services/setup.html
 
-1) Install google play service. 
+1) Install google play services. 
 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
-2) Import play service project into the workspace.
+2) Import  google play services project into the workspace.
 
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
@@ -32,13 +32,13 @@
 
 ![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
 
-### 3) Check your AndroidManifest.xml file.
+### 3) Check your **AndroidManifest.xml** file.
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
 
-### 4) Also check AndroidManifest.xml file again, below activities should be added.
+### 4) Also check **AndroidManifest.xml** file again, below activities should be added.
 
 ```
 <activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
