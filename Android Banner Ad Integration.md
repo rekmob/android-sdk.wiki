@@ -8,6 +8,8 @@
 
 > http://developer.android.com/google/play-services/setup.html
 
+![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
+
 ### 3) Check your AndroidManifest.xml file.
 ```
 <uses-permission android:name="android.permission.INTERNET" />
