@@ -16,13 +16,13 @@
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
-3) Right click project folder and click ***properties***
+3) Right click project folder and click **properties**
 ![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
 
-4) Select _Android_ and click _add_ button
+4) Select **Android** from left pane, and click **add** to select google play service.
 ![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
 
-5) Select _Play Service Project_ from list.
+5) Select **Play Service Project** from list.
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
 ![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
