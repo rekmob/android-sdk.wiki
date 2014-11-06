@@ -32,6 +32,7 @@
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
+
 ### 4) Also check AndroidManifest.xml file again, below activities should be added.
 
 ```
@@ -44,6 +45,8 @@
 <activity android:name="com.google.android.gms.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 ```
 
+![rekmob android manifest](http://rekmob.s3.amazonaws.com/rekmobWiki/img/manifestr.png)
+
 ### 5) Define an ad view on your layout file(Layout/main.xml).
 
 ```
@@ -55,6 +58,7 @@
 />
 
 ```
+![rekmob android layout](http://rekmob.s3.amazonaws.com/rekmobWiki/img/rekmobView.png)
 
 ### 6)	At the end on your activity.
 	
@@ -94,3 +98,4 @@
  }
   
 ```
+![rekmob android activity](http://rekmob.s3.amazonaws.com/rekmobWiki/img/activity.png)
