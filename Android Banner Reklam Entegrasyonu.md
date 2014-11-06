@@ -12,7 +12,7 @@
 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
-2.2) Google Play services projesini çalışma alanınıza ekleyiniz.
+2.2) Google play services projesini çalışma alanınıza ekleyiniz.
 
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
@@ -32,7 +32,7 @@
 
 ![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
 
-### 3) AndroidManifest.xml dosyasında aşağıdaki izinler olmalı:
+### 3) **AndroidManifest.xml** dosyasında aşağıdaki izinler olmalı:
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
