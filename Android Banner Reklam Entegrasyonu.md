@@ -6,7 +6,7 @@
 
 ### 2) Google play service projesini bağlayınız ve ayarlarını yapınız. 
 
-> https://developers.google.com/mobile-ads-sdk/docs/?hl=TR
+> http://developer.android.com/google/play-services/setup.html
 
 1) Google play service projesini kurunuz.
 
