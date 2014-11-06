@@ -8,7 +8,13 @@
 
 > http://developer.android.com/google/play-services/setup.html
 
-![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
+![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
+
+![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
+
+![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
+
+![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
 ### 3) Check your AndroidManifest.xml file.
 ```
