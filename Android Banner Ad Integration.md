@@ -14,7 +14,13 @@
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
-![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
+![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
+
+![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
+
+![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
+
+![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.jpg)
 
 ### 3) Check your AndroidManifest.xml file.
 ```
