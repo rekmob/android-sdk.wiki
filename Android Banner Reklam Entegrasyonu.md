@@ -8,25 +8,25 @@
 
 > http://developer.android.com/google/play-services/setup.html
 
-1) Google play services projesini kurunuz.
+2.1) Google play services projesini kurunuz.
 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
-2) Google Play services projesini çalışma alanınıza ekleyiniz.
+2.2) Google Play services projesini çalışma alanınıza ekleyiniz.
 
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
-3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
+2.3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
 
 ![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
 
-4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
+2.4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
 
 ![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
 
-5) Listeden **Google Play Services** projesini seçiniz.
+2.5) Listeden **Google Play Services** projesini seçiniz.
 
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
