@@ -9,20 +9,25 @@
 > http://developer.android.com/google/play-services/setup.html
 
 1) Install google play service. 
+
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
 2) Import play service project into the workspace.
+
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
 3) Right click project folder and click **properties**
+
 ![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
 
 4) Select **Android** from left pane, and click **add** to select google play service.
+
 ![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
 
 5) Select **Play Service Project** from list.
+
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
 ![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
@@ -58,6 +63,7 @@
 />
 
 ```
+
 ![rekmob android layout](http://rekmob.s3.amazonaws.com/rekmobWiki/img/rekmobView.png)
 
 ### 6)	At the end on your activity.
@@ -98,4 +104,5 @@
  }
   
 ```
+
 ![rekmob android activity](http://rekmob.s3.amazonaws.com/rekmobWiki/img/activity.png)
