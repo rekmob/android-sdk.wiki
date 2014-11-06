@@ -5,41 +5,41 @@
 ![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/libs_sdk.png)
 
 
-### 2) Google play service projesini bağlayınız ve ayarlarını yapınız. 
+### 2) Google play services projesini bağlayınız ve ayarlarını yapınız. 
 
 > http://developer.android.com/google/play-services/setup.html
 
-1) Google play service projesini kurunuz.
+2.1) Google play services projesini kurunuz.
 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
-2) Play service projesini çalışma alanınıza ekleyiniz.
+2.2) Google play services projesini çalışma alanınıza ekleyiniz.
 
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
 
-3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
+2.3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
 
 ![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
 
-4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
+2.4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
 
 ![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
 
-5) Listeden **Google Play Service** projesini seçiniz.
+2.5) Listeden **Google Play Service** projesini seçiniz.
 
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
 ![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
 
 
-### 3) AndroidManifest.xml dosyasında aşağıdaki izinler olmalı:
+### 3) **AndroidManifest.xml** dosyasında aşağıdaki izinler olmalı:
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
-### 4) AndroidManifest.xml dosyasına aşağıdaki activity’ler eklenmeli:
+### 4) **AndroidManifest.xml** dosyasına aşağıdaki activity’ler eklenmeli:
 
 ```
 <activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
