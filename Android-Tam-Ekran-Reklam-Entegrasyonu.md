@@ -2,9 +2,37 @@
 
 > <i class="icon-bullseye"></i> Ayrıca android support kütüphanesini de eklemelisiniz:  Eclipse: projede sağ tıklayın > **Android Tools** > **Add Support Library**
 
+![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/libs_sdk.png)
+
+
 ### 2) Google play service projesini bağlayınız ve ayarlarını yapınız. 
 
 > https://developers.google.com/mobile-ads-sdk/docs/?hl=TR
+
+1) Google play service projesini kurunuz.
+
+![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
+
+2) Play service projesini çalışma alanınıza ekleyiniz.
+
+![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
+
+![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
+
+3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
+
+![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
+
+4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
+
+![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
+
+5) Listeden **Google Play Service** projesini seçiniz.
+
+![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
+
+![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
+
 
 ### 3) AndroidManifest.xml dosyasında aşağıdaki izinler olmalı:
 ```
@@ -24,6 +52,9 @@
 ```
 
 > <i class="icon-bullseye"></i> Manifest dosyanıza eklediğiniz activity class’larını lütfen kontrol ediniz.
+
+![rekmob android manifest](http://rekmob.s3.amazonaws.com/rekmobWiki/img/manifestr.png)
+
 
 ### 5) Rekmob Interstistial reklam oluşturulmalı ve gösterilmeli
 
