@@ -20,7 +20,7 @@
 
 ![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
 
-![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.jpg)
+![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
 
 ### 3) Check your AndroidManifest.xml file.
 ```
