@@ -51,6 +51,8 @@
 
 > <i class="icon-bullseye"></i> Manifest dosyanıza eklediğiniz activity class’larını lütfen kontrol ediniz.
 
+![rekmob android manifest](http://rekmob.s3.amazonaws.com/rekmobWiki/img/manifestr.png)
+
 ### 5) Layout/main.xml dosyanıza aşağıdaki View kodunu koyunuz.
 
 ```
@@ -62,6 +64,8 @@
 />
 
 ```
+
+![rekmob android layout](http://rekmob.s3.amazonaws.com/rekmobWiki/img/rekmobView.png)
 
 ### 6)	Activity içerisinde:
 	
@@ -101,3 +105,5 @@
     }
   
 ```
+
+![rekmob android activity](http://rekmob.s3.amazonaws.com/rekmobWiki/img/activity.png)
