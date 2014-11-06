@@ -8,8 +8,10 @@
 
 > http://developer.android.com/google/play-services/setup.html
 
+1) Install google play service. 
 ![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
 
+2) Import play service project into the workspace.
 ![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
 
 ![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
