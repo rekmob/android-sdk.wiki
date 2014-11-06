@@ -2,6 +2,8 @@
 
 > <i class="icon-bullseye"></i> Also rekmob sdk needs Android Support Library. To add on Eclipse: right click on your project > **Android Tools** > **Add Support Library**
 
+![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/libs_sdk.png)
+
 ### 2) Please integrate Google Play Services to your project. 
 
 > http://developer.android.com/google/play-services/setup.html
