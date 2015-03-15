@@ -10,4 +10,4 @@
 - [Android Banner Entegrasyonu](https://github.com/rekmob/android-sdk/wiki/Android-Banner-Reklam-Entegrasyonu)
 - [Android Tam Ekran Entegrasyonu](https://github.com/rekmob/android-sdk/wiki/Android-Tam-Ekran-Reklam-Entegrasyonu)
 
-> [![Mobile Ad Network](https://rekmob.s3.amazonaws.com/img/logo.png)](https://www.rekmob.com)
+[![Mobile Ad Network](https://rekmob.s3.amazonaws.com/img/logo.png)](https://www.rekmob.com)
