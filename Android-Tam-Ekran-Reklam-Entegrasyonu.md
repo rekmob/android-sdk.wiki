@@ -1,74 +1,70 @@
-###1) Rekmob reklam kütüphanesini (rekmob-sdk-vx.jar) “/libs” klasörü altına atınız.
-
-> <i class="icon-bullseye"></i> Ayrıca android support kütüphanesini de eklemelisiniz:  Eclipse: projede sağ tıklayın > **Android Tools** > **Add Support Library**
-
-![rekmob sdk libs](http://rekmob.s3.amazonaws.com/rekmobWiki/img/libs_sdk.png)
-
-
-### 2) Google play services projesini bağlayınız ve ayarlarını yapınız. 
-
-> http://developer.android.com/google/play-services/setup.html
-
-2.1) Google play services projesini kurunuz.
-
-![play service install](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_install.png)
-
-2.2) Google play services projesini çalışma alanınıza ekleyiniz.
-
-![play service import](http://rekmob.s3.amazonaws.com/rekmobWiki/img/new_application_project_existing.png)
-
-![play service select](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service.png)
-
-2.3) Proje klasörünüze sağ tıplayıp **properties** menüsünü seçiniz.
-
-![properties android](http://rekmob.s3.amazonaws.com/rekmobWiki/img/protperties.jpg)
-
-2.4) Sol taraftaki menüden **Android** seçeneğini seçip, sağ alttan **Add** butonuna tıklayınız.
-
-![properties android lib](http://rekmob.s3.amazonaws.com/rekmobWiki/img/android_play_service_lib.png)
-
-2.5) Listeden **Google Play Service** projesini seçiniz.
-
-![android play_service](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_lib_add.jpg)
-
-![android play_service_add](http://rekmob.s3.amazonaws.com/rekmobWiki/img/play_service_final.png)
-
-
-### 3) **AndroidManifest.xml** dosyasında aşağıdaki izinler olmalı:
+###1) Gradle dosyanıza Rekmob bağımlılıklarını ekleyiniz.
+``` 
+repositories{
+    maven{
+        url "http://dl.bintray.com/rekmob/android-sdk"
+      }
+    }
+dependencies {
+    compile 'com.rekmob:android-sdk:3.3.0'
+} 
+```
+### 2) **AndroidManifest.xml** dosyanıza gerekli izinleri ve activity'leri ekleyiniz.
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
-### 4) **AndroidManifest.xml** dosyasına aşağıdaki activity’ler eklenmeli:
-
 ```
 <activity android:name="com.rekmob.ads.RekmobActivity" android:configChanges="keyboardHidden|orientation" />
-<activity android:name="com.rekmob.ads.RekmobMraidActivity" android:configChanges="keyboardHidden|orientation" />
-<activity android:name="com.rekmob.ads.RekmobBrowser" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.ads.MraidActivity" android:configChanges="keyboardHidden|orientation" />
+<activity android:name="com.rekmob.common.RekmobBrowser" android:configChanges="keyboardHidden|orientation" />
 
 <!-- Google Play Service --> 
 <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
 <activity android:name="com.google.android.gms.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 ```
-
-> <i class="icon-bullseye"></i> Manifest dosyanıza eklediğiniz activity class’larını lütfen kontrol ediniz.
-
-![rekmob android manifest](http://rekmob.s3.amazonaws.com/rekmobWiki/img/manifestr.png)
-
-
-### 5) Rekmob Interstistial reklam oluşturulmalı ve gösterilmeli
+### 3)	Activity dosyanıza gerekli kodları ekleyiniz.
+	
+> Genel konfigurasyon aşağıdaki gibidir. onDestroy methodunda reklamı destroy etmeyi unutmayınız!
 
 ```
 
-public class ExampleActivity extends Activity implements RekmobInterstitialAdListener {
+public class ExampleActivity extends Activity {
     RekmobInterstitial rekmobInterstitial;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.main);
-        rekmobInterstitial = new RekmobInterstitial(this, AD_UNIT_ID_HERE); 
-       rekmobInterstitial.setInterstitialAdListener(this);
+        rekmobInterstitial = new RekmobInterstitial(this, REKMOB_AD_UNIT_ID_HERE); 
+        rekmobInterstitial.setInterstitialAdListener(new RekmobInterstitial.InterstitialAdListener() {
+            @Override
+            public void onInterstitialLoaded(RekmobInterstitial interstitial) {
+                    if(interstitial.isReady()){
+                        interstitial.show();
+                    }
+            }
+
+            @Override
+            public void onInterstitialFailed(RekmobInterstitial interstitial, RekmobErrorCode errorCode) {
+
+            }
+
+            @Override
+            public void onInterstitialShown(RekmobInterstitial interstitial) {
+
+            }
+
+            @Override
+            public void onInterstitialClicked(RekmobInterstitial interstitial) {
+
+            }
+
+            @Override
+            public void onInterstitialDismissed(RekmobInterstitial interstitial) {
+
+            }
+        });
        rekmobInterstitial.load();
     }
 
@@ -80,27 +76,7 @@ public class ExampleActivity extends Activity implements RekmobInterstitialAdLis
         super.onDestroy();
     }
 
-    // InterstitialAdListener methods
-    @Override
-    public void onInterstitialLoaded(RekmobInterstitial interstitial) {
-        if (rekmobInterstitial.isReady()) {
-            rekmobInterstitial.show();
-        } else {
-            // Other code
-        }
-    }
-
-    @Override
-    public void onInterstitialFailed(RekmobInterstitial interstitial, String error){}
-
-    @Override
-    public void onInterstitialShown(RekmobInterstitial interstitial) {}
-
-    @Override
-    public void onInterstitialClicked(RekmobInterstitial interstitial) {}
-
-    @Override
-    public void onInterstitialDismissed(RekmobInterstitial interstitial) {}
+ 
 }
-
+  
 ```
