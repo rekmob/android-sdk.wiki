@@ -1,13 +1,14 @@
 ###1) Put the Rekmob dependency into your gradle build file
- ```repositories{
-        maven{
-            url "http://dl.bintray.com/rekmob/android-sdk"
-        }
+``` 
+repositories{
+    maven{
+        url "http://dl.bintray.com/rekmob/android-sdk"
+      }
     }
 dependencies {
     compile 'com.rekmob:android-sdk:3.3.0'
-} ```
-
+} 
+```
 ### 2) Check your **AndroidManifest.xml** file and add following permissions and activities.
 ```
 <uses-permission android:name="android.permission.INTERNET" />
@@ -33,10 +34,8 @@ dependencies {
 />
 
 ```
-
 ### 4)	Finally, add codes into Activity.
 	
-
 > Simple configuration is like below code. Don't forget to destroy view onDestroy method!
 
 ```
